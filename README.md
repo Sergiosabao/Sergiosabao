@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hola, soy Sergio Alejandro Sabao 👋
 
-<!--
-**Sergiosabao/Sergiosabao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante avanzado de **Tecnicatura Superior en Soporte de Infraestructura de TI** | Explorando **QA Manual** y **Redes**
 
-Here are some ideas to get you started:
+📍 Barranqueras, Chaco, Argentina
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📌 En qué estoy hoy
+
+* **Soporte e Infraestructura:** Cursando la Tecnicatura Superior en Soporte de Infraestructura de TI, con nociones iniciales de **Linux** (comandos básicos de consola y edición de archivos) y fundamentos de redes.
+* **Quality Assurance (QA):** Iniciando en **QA Manual** (pasos de prueba, reportes de defectos y práctica introductoria en uTest Academy).
+* **Próximos pasos:** Afianzar bases de redes, seguir practicando QA Manual y, más adelante, dar mis primeros pasos en **Python**.
+
+---
+
+### 📫 Contacto
+
+* **LinkedIn:** [linkedin.com/in/sergio-alejandro-sabao-b895a4308](https://www.linkedin.com/in/sergio-alejandro-sabao-b895a4308)
+* **Email:** sergiosabao67@gmail.com
